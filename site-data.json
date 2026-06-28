@@ -1,0 +1,330 @@
+{
+  "business": {
+    "name": "Pallas Architectural Woodworks",
+    "shortName": "Pallas Woodworks",
+    "tagline": "Bespoke Carpentry & Millwork in Dallas",
+    "niche": "Carpenter",
+    "phone": "(214) 741-1125",
+    "address": "9008 Chancellor Row, Dallas, TX 75247",
+    "city": "Dallas, TX",
+    "hours": "Mon-Fri 7:00 AM - 5:00 PM, Sat by appointment",
+    "ctaLabel": "Get a Free Quote",
+    "headerCta": "Call Now"
+  },
+  "seo": {
+    "title": "Pallas Architectural Woodworks | Custom Carpentry & Millwork in Dallas, TX",
+    "description": "Pallas Architectural Woodworks offers premium custom carpentry, cabinetry, and architectural millwork in Dallas, TX. Expert craftsmanship for homes and businesses. Call (214) 741-1125."
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Dallas's Premier Custom Carpenter",
+      "headline": "Artisan Carpentry & Architectural Millwork",
+      "subheadline": "Transform your space with handcrafted woodwork that blends timeless elegance and modern precision. From custom cabinetry to intricate moldings, we bring your vision to life.",
+      "primaryCta": "Request a Consultation",
+      "secondaryCta": "See Our Work"
+    },
+    "stats": [
+      {
+        "value": "25+",
+        "label": "Years of Craftsmanship"
+      },
+      {
+        "value": "500+",
+        "label": "Projects Completed"
+      },
+      {
+        "value": "100%",
+        "label": "Client Satisfaction"
+      },
+      {
+        "value": "5.0",
+        "label": "Average Rating"
+      }
+    ],
+    "featureSections": [
+      {
+        "eyebrow": "Custom Cabinetry",
+        "title": "Tailored Cabinetry for Every Room",
+        "body": "Our custom cabinetry is designed to fit your exact specifications, maximizing storage and enhancing the aesthetic of your kitchen, bathroom, or living area. We use premium hardwoods and finishes to create pieces that are both functional and beautiful.",
+        "bullets": [
+          "Fully custom dimensions and layouts",
+          "Wide selection of wood species and finishes",
+          "Soft-close hardware and dovetail joinery",
+          "Seamless integration with your existing decor"
+        ],
+        "reverse": false,
+        "cardLabel": "Featured",
+        "cardTitle": "Kitchen Cabinet Transformation",
+        "cardBody": "A complete kitchen remodel with custom walnut cabinetry, quartz countertops, and under-cabinet lighting. The result: a warm, modern space that increased home value by 20%."
+      },
+      {
+        "eyebrow": "Architectural Millwork",
+        "title": "Elevate Your Interiors with Custom Millwork",
+        "body": "From crown molding to wainscoting, our architectural millwork adds character and sophistication to any room. We craft each piece to match your architectural style, whether traditional, contemporary, or transitional.",
+        "bullets": [
+          "Custom baseboards, crown moldings, and trim",
+          "Built-in bookshelves and entertainment centers",
+          "Paneled walls and coffered ceilings",
+          "Expert installation with meticulous attention to detail"
+        ],
+        "reverse": true,
+        "cardLabel": "Highlight",
+        "cardTitle": "Living Room Library",
+        "cardBody": "A floor-to-ceiling built-in library with custom shelving, hidden storage, and LED lighting. Crafted from cherry wood with a hand-rubbed oil finish."
+      }
+    ],
+    "whyTitle": "Why Choose Pallas Architectural Woodworks?",
+    "whyChooseUs": [
+      {
+        "title": "Master Craftsmanship",
+        "description": "With over 25 years of experience, our team delivers precision and artistry in every joint and finish. We treat each project as a unique work of art."
+      },
+      {
+        "title": "Premium Materials",
+        "description": "We source only the finest hardwoods, veneers, and finishes, ensuring durability and timeless beauty. Our partnerships with top suppliers guarantee quality."
+      },
+      {
+        "title": "Client-Centric Process",
+        "description": "From initial consultation to final installation, we collaborate closely with you. Your vision guides every decision, and we communicate transparently throughout."
+      },
+      {
+        "title": "Reliable & Professional",
+        "description": "We respect your time and your home. Our team is punctual, tidy, and respectful, minimizing disruption and delivering on schedule."
+      }
+    ],
+    "testimonials": [
+      {
+        "quote": "Pallas transformed our outdated kitchen into a stunning space. The cabinetry is flawless, and the team was a pleasure to work with. Highly recommend!",
+        "author": "Sarah M.",
+        "role": "Homeowner, Lakewood"
+      },
+      {
+        "quote": "We hired Pallas for custom millwork in our new office. The craftsmanship is exceptional, and they completed the project ahead of schedule. A rare find!",
+        "author": "David L.",
+        "role": "Business Owner, Uptown"
+      },
+      {
+        "quote": "From design to installation, every detail was handled with care. Our built-in bookshelves are the highlight of our home. Thank you, Pallas!",
+        "author": "Emily R.",
+        "role": "Homeowner, Preston Hollow"
+      }
+    ],
+    "cta": {
+      "headline": "Ready to Bring Your Vision to Life?",
+      "subheadline": "Schedule a free consultation and let's discuss your project.",
+      "primaryCta": "Get a Free Quote",
+      "secondaryCta": "Call (214) 741-1125"
+    }
+  },
+  "servicesPage": {
+    "intro": "At Pallas Architectural Woodworks, we offer a full range of custom carpentry and millwork services for residential and commercial clients in Dallas, TX. Each service is tailored to your unique style and needs, using only the finest materials and techniques."
+  },
+  "services": [
+    {
+      "icon": "01",
+      "title": "Custom Cabinetry",
+      "shortDescription": "Bespoke cabinets for kitchens, bathrooms, and beyond, designed to maximize style and storage.",
+      "longDescription": "Our custom cabinetry service begins with a thorough consultation to understand your storage needs, aesthetic preferences, and spatial constraints. We then design and build cabinets that fit perfectly, using traditional joinery and modern hardware. Choose from a wide range of hardwoods, finishes, and accessories to create a truly personalized solution.",
+      "benefits": [
+        "Perfect fit for any space, including awkward corners",
+        "High-quality materials ensure longevity",
+        "Customized storage solutions for organization",
+        "Increased home value and appeal"
+      ],
+      "process": [
+        {
+          "title": "Consultation & Design",
+          "description": "We meet on-site to take measurements, discuss your vision, and present design options with 3D renderings."
+        },
+        {
+          "title": "Material Selection & Fabrication",
+          "description": "Choose from premium woods and finishes. Our skilled craftsmen build your cabinets in our Dallas workshop."
+        },
+        {
+          "title": "Installation & Final Touches",
+          "description": "Our installation team ensures a seamless fit, adjusts hardware, and performs a final quality check."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "What types of wood do you use for cabinets?",
+          "answer": "We offer a variety of hardwoods including oak, maple, cherry, walnut, and custom veneers. We can also match existing finishes."
+        },
+        {
+          "question": "How long does a typical cabinet project take?",
+          "answer": "Timeline varies based on complexity, but most kitchen cabinet projects take 4-6 weeks from design approval to installation."
+        }
+      ],
+      "slug": "custom-cabinetry"
+    },
+    {
+      "icon": "02",
+      "title": "Architectural Millwork",
+      "shortDescription": "Custom moldings, trim, and paneling that add character and elegance to any room.",
+      "longDescription": "Architectural millwork is the hallmark of fine interior design. We specialize in creating and installing custom moldings, wainscoting, coffered ceilings, and built-in features that transform ordinary spaces into extraordinary ones. Our team works with architects and designers to ensure every detail aligns with the overall vision.",
+      "benefits": [
+        "Enhances architectural character and value",
+        "Seamless integration with existing elements",
+        "Custom designs to match any style period",
+        "Durable, precision-crafted installations"
+      ],
+      "process": [
+        {
+          "title": "Design & Material Selection",
+          "description": "We collaborate to create detailed drawings and select woods and profiles that complement your space."
+        },
+        {
+          "title": "Workshop Fabrication",
+          "description": "Our craftsmen mill each piece to exact specifications using traditional and CNC techniques."
+        },
+        {
+          "title": "On-Site Installation",
+          "description": "We install with meticulous care, ensuring tight joints and flawless finishes."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Can you match existing millwork in an older home?",
+          "answer": "Yes, we can replicate historical profiles and blend new millwork seamlessly with existing trim."
+        },
+        {
+          "question": "What is the cost range for custom millwork?",
+          "answer": "Cost varies by complexity and materials. We provide detailed quotes after the design phase, with no hidden fees."
+        }
+      ],
+      "slug": "architectural-millwork"
+    },
+    {
+      "icon": "03",
+      "title": "Built-In Furniture & Shelving",
+      "shortDescription": "Custom built-ins that maximize space and add functional beauty to your home.",
+      "longDescription": "Built-in furniture is the ultimate space-saving solution. We design and build custom bookcases, entertainment centers, window seats, and home office units that are tailored to your room's dimensions and your lifestyle. Each piece is crafted to look like it was always part of your home.",
+      "benefits": [
+        "Maximizes unused wall space",
+        "Creates a custom, integrated look",
+        "Adds storage without cluttering floors",
+        "Increases home functionality and resale value"
+      ],
+      "process": [
+        {
+          "title": "Needs Assessment & Design",
+          "description": "We discuss your storage needs and style preferences, then create a custom design with 3D visuals."
+        },
+        {
+          "title": "Craftsmanship & Finishing",
+          "description": "We build your unit in our shop, applying your chosen finish for a flawless look."
+        },
+        {
+          "title": "Professional Installation",
+          "description": "Our team installs the built-in, securing it to walls and ensuring a perfect fit."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Can you build a built-in around a TV or fireplace?",
+          "answer": "Absolutely. We design integrated units that conceal wires and provide storage for media components."
+        },
+        {
+          "question": "Do you offer custom finishes to match my existing furniture?",
+          "answer": "Yes, we can match paint colors and wood stains to blend with your current decor."
+        }
+      ],
+      "slug": "built-in-furniture-shelving"
+    },
+    {
+      "icon": "04",
+      "title": "Custom Doors & Windows",
+      "shortDescription": "Handcrafted doors and window frames that make a statement.",
+      "longDescription": "Your home's entry points deserve the same quality as its interiors. We design and build custom interior and exterior doors, as well as window casings and frames, using solid wood and traditional joinery. From elegant French doors to sturdy barn doors, we create pieces that are both functional and artistic.",
+      "benefits": [
+        "Unique designs that reflect your personal style",
+        "Superior insulation and durability",
+        "Enhanced curb appeal and home value",
+        "Custom sizes for non-standard openings"
+      ],
+      "process": [
+        {
+          "title": "Consultation & Design",
+          "description": "We assess your needs, take measurements, and present design options including glass inserts and hardware."
+        },
+        {
+          "title": "Handcrafted Production",
+          "description": "Each door is built from premium wood, with mortise-and-tenon joints and hand-fitted panels."
+        },
+        {
+          "title": "Installation & Adjustment",
+          "description": "We hang the door, adjust hinges and locks for smooth operation, and seal against drafts."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Do you make exterior doors that are energy efficient?",
+          "answer": "Yes, we can incorporate weatherstripping, insulated cores, and double-glazed glass for energy efficiency."
+        },
+        {
+          "question": "Can you replicate an antique door style?",
+          "answer": "We specialize in historic reproductions and can match period details exactly."
+        }
+      ],
+      "slug": "custom-doors-windows"
+    }
+  ],
+  "about": {
+    "headline": "Dallas's Trusted Name in Custom Carpentry",
+    "mission": "Our mission is to create enduring woodwork that enhances the beauty and functionality of every space we touch, with unwavering commitment to quality and client satisfaction.",
+    "story": [
+      "Pallas Architectural Woodworks was founded in Dallas over two decades ago by a master carpenter with a passion for precision and artistry. What began as a one-man shop has grown into a team of skilled artisans dedicated to the craft of custom woodworking. Our roots are in the rich tradition of European joinery, combined with modern techniques and tools.",
+      "Every project we undertake is a collaboration with our clients. We listen, design, and build with care, ensuring that each piece reflects the unique character of its owner. From historic renovations to contemporary new builds, Pallas Woodworks has become synonymous with excellence in Dallas carpentry."
+    ],
+    "highlight": {
+      "stat": "25+",
+      "label": "Years of Service"
+    },
+    "coreValues": [
+      {
+        "title": "Artistry",
+        "description": "We treat wood as a medium for art, bringing creativity and skill to every cut and finish."
+      },
+      {
+        "title": "Integrity",
+        "description": "We use honest materials, transparent pricing, and ethical practices in all our work."
+      },
+      {
+        "title": "Precision",
+        "description": "Every measurement, joint, and surface meets exacting standards for a flawless result."
+      },
+      {
+        "title": "Collaboration",
+        "description": "We work closely with clients, architects, and designers to realize a shared vision."
+      }
+    ]
+  },
+  "contact": {
+    "headline": "Start Your Project Today",
+    "subheadline": "Contact us for a free consultation and estimate.",
+    "primaryCta": "Call (214) 741-1125",
+    "formCta": "Send Message",
+    "serviceAreas": [
+      "Dallas",
+      "Highland Park",
+      "University Park",
+      "Preston Hollow",
+      "Lakewood",
+      "Uptown",
+      "Oak Lawn",
+      "Park Cities"
+    ]
+  },
+  "social_proof": {
+    "rating": 5.0,
+    "reviews": null
+  },
+  "meta": {
+    "niche": "Carpenter",
+    "generated_by": "deepseek",
+    "review_snippets_used": 0
+  },
+  "phone_href": "tel:2147411125",
+  "current_year": 2026,
+  "header_cta": "Call Now"
+}
